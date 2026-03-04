@@ -1,4 +1,4 @@
-# VAT Engine - UK & EU Digital Products
+﻿# VAT Engine - UK & EU Digital Products
 
 A full-stack VAT calculation engine for digital product sales across the **United Kingdom** and **European Union**.
 Built as an internship project demonstrating clean architecture, regulatory reasoning, and modern UI design.
@@ -268,8 +268,27 @@ For full details, see [ASSUMPTIONS.md](ASSUMPTIONS.md).
 
 ---
 
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch: `git checkout -b feature/your-feature`
+3. Commit changes with meaningful messages: `git commit -m "feat: add your feature"`
+4. Push to your branch: `git push origin feature/your-feature`
+5. Open a Pull Request against `main`
+
+### Commit Message Convention
+
+| Prefix     | Usage                        |
+|------------|------------------------------|
+| `feat:`    | New feature                  |
+| `fix:`     | Bug fix                      |
+| `docs:`    | Documentation changes        |
+| `test:`    | Adding or updating tests     |
+| `refactor:`| Code refactoring             |
+| `chore:`   | Maintenance tasks            |
+
+---
+
 ## License
 
 MIT - Arul Murugan S B
-#   P A A A I D  
- 
